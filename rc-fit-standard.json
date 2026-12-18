@@ -1,0 +1,86 @@
+{
+  "name": "RC Fit Standard",
+  "version": "1.0",
+  "date": "2026-12-18",
+  "publisher": "RC Fit Guide",
+  "url": "https://rcfitguide.com/",
+  "description": "The RC Fit Standard rates RC aircraft on five measurable dimensions: Wingspan (mm), Flying Weight (g), Motor KV (RPM per volt), Channels (count), and Battery (cell count + mAh). Ratings use measured values, not adjectives.",
+  "license": "CC-BY-4.0",
+  "dimensions": [
+    {
+      "id": "wingspan",
+      "name": "Wingspan",
+      "unit": "mm",
+      "definition": "Tip-to-tip wing span in millimetres; beginner foam planes sit between 400 and 900 mm.",
+      "data_field": "wingspan_mm"
+    },
+    {
+      "id": "flying_weight",
+      "name": "Flying Weight",
+      "unit": "g",
+      "definition": "All-up ready-to-fly weight in grams; indoor micros are 35-60 g, park flyers 90-120 g, trainers up to 400 g.",
+      "data_field": "flying_weight_g"
+    },
+    {
+      "id": "motor_kv",
+      "name": "Motor KV",
+      "unit": "RPM/V",
+      "definition": "Brushless motor speed constant: no-load RPM per volt of battery; match KV to cell count and prop.",
+      "data_field": "motor"
+    },
+    {
+      "id": "channels",
+      "name": "Channels",
+      "unit": "count",
+      "definition": "Minimum radio channel count required; a 4-channel radio covers throttle, elevator, rudder and aileron.",
+      "data_field": "channels"
+    },
+    {
+      "id": "battery",
+      "name": "Battery",
+      "unit": "cells + mAh",
+      "definition": "LiPo cell count (S) and capacity range in mAh; micro foam planes fly on 1S or 2S packs of 100-250 mAh, 900 mm trainers on 3S 800 mAh.",
+      "data_fields": ["battery_cells_s", "battery_mah"]
+    }
+  ],
+  "tiers": [
+    {
+      "tier": "foam PNP starter",
+      "filter": "airframe = foam AND class IN (Trainer, Micro indoor)",
+      "models": 4,
+      "wingspan_mm": "420-900",
+      "flying_weight_g": "55-390",
+      "channels": 4,
+      "battery": "2S 100-250 mAh or 3S 800 mAh",
+      "price_usd_pnp": "100-115",
+      "examples": ["E2104 SAKURA", "E3104 J3 Firebird", "E3204 Savage Bobber", "E4004 PT-19"]
+    },
+    {
+      "tier": "balsa trainer",
+      "filter": "airframe = balsa AND class = Trainer",
+      "models": 10,
+      "wingspan_mm": "400-2000",
+      "flying_weight_g": "110-4200",
+      "channels": "3-6",
+      "battery": "1S (micro) to 6S 8000-16000 mAh (large)",
+      "price_usd_pnp": "85-600",
+      "examples": ["R0304 Mini Trainer", "T0904 Trainer", "SA1404 J-3 Cub"]
+    },
+    {
+      "tier": "foam 3D / aerobat entry",
+      "filter": "airframe = foam AND class = 3D aerobat",
+      "models": 7,
+      "wingspan_mm": "420-1200",
+      "flying_weight_g": "57-700",
+      "channels": 4,
+      "battery": "2S-3S 400-1800 mAh",
+      "price_usd_pnp": "70-229",
+      "examples": ["E2114 SAKURA Mini", "E3004 PITTS biplane", "E1704 Yak-55", "E3704 Edge-540", "E3804 Extra-NG"]
+    }
+  ],
+  "data": {
+    "csv": "beginner-plane-data.csv",
+    "json": "beginner-plane-data.json",
+    "rows": 53
+  }
+}

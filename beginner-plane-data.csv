@@ -1,0 +1,54 @@
+sku,model,class,type,airframe,wingspan_mm,flying_weight_g,motor,channels,channel_note,battery_cells_s,battery_mah,covering,price_usd_pnp,source_page
+K0704,K0704 Newton,Micro indoor,1920s vintage monoplane,balsa,358,40,1104 3700KV,3,,1,1S 150-200 mAh,included,100,https://rcfitguide.com/warbirds.html
+K0404,K0404 SE5A,Scale warbird,WWI biplane,balsa,378,40,1104 3700KV,3,,1,1S 200-250 mAh,included,120,https://rcfitguide.com/warbirds.html
+K0604,K0604 Pup,Scale warbird,WWI biplane,balsa,378,42,1104 3700KV,3,,1,1S 150-200 mAh,included,105,https://rcfitguide.com/warbirds.html
+K5-AEROMAX,K5 AEROMAX,Trainer,Balsa trainer,balsa,400,,matched power combo,3,,1,1S,build & cover yourself,99,https://rcfitguide.com/trainers.html
+E2104,E2104 SAKURA,Micro indoor,Micro indoor,foam,420,55,MC1106 3800KV,4,,2,2S 100-250 mAh,none (EPP/PP foam),100,https://rcfitguide.com/foam-pnp-lineup.html
+E2114,E2114 SAKURA Mini,3D aerobat,Micro 3D / F3P,foam,420,62,MC1106-1108 3300-3800KV,4,,2,2S 100-250 mAh,none (EPP/PP foam),70,https://rcfitguide.com/foam-pnp-lineup.html
+E3004,E3004 PITTS biplane,3D aerobat,Micro aerobat,foam,450,57,MC1106 3800KV,4,,2,2S 150-250 mAh,none (EPP/PP foam),105,https://rcfitguide.com/foam-pnp-lineup.html
+K0804,K0804 Vintage Monoplane,Micro indoor,1930s-style monoplane,balsa,480,30,1104 3700KV,3,,1,1S 100-150 mAh,included,110,https://rcfitguide.com/warbirds.html
+EA0104,EA0104 KIT-FOX Mini,Bush / utility,Bush / utility high-wing,balsa,570,,matched combo,4,,2,2S,factory covered,95,https://rcfitguide.com/warbirds.html
+R0304,R0304 Mini Trainer,Trainer,Balsa trainer,balsa,580,110,MM1404 2900KV,4,,2,2S 250-500 mAh,bare frame (film extra),85,https://rcfitguide.com/trainers.html
+E3104,E3104 J3 Firebird,Trainer,Beginner trainer,foam,600,110,MC1108 4000KV,4,,2,2S 150-250 mAh,none (EPP/PP foam),115,https://rcfitguide.com/foam-pnp-lineup.html
+E3204,E3204 Savage Bobber,Trainer,Beginner trainer,foam,600,98,MC1108 4000KV,4,,2,2S 150-200 mAh,none (EPP/PP foam),115,https://rcfitguide.com/foam-pnp-lineup.html
+E4404,E4404 Sakura Plus,Park sport,Park sport,foam,600,380,MM2208 1700KV,4,,3,3S 400-600 mAh,none (EPP/PP foam),90,https://rcfitguide.com/foam-pnp-lineup.html
+T0904,T0904 Trainer,Trainer,Balsa trainer,balsa,745,160,MM1404 2900KV,4,,2,2S 200-300 mAh,bare frame (film extra),90,https://rcfitguide.com/trainers.html
+SC2204B,SC2204B Fokker DR1,Scale warbird,WWI triplane,balsa,770,650,2216 920KV,4,,3,3S 1500-2200 mAh,red film included,230,https://rcfitguide.com/warbirds.html
+E1704,E1704 Yak-55,3D aerobat,3D aerobat,foam,800,400,2212-class 1400KV,4,,3,3S 1200-1500 mAh,none (EPP/PP foam),102,https://rcfitguide.com/foam-pnp-lineup.html
+E3904,E3904 FanTrainer,EDF jet,EDF jet-style,foam,800,,64 mm ducted fan unit,4,,4,4S 1100 mAh,none (EPP/PP foam),176,https://rcfitguide.com/foam-pnp-lineup.html
+EA0304,EA0304 Devil Ray,3D aerobat,Park 3D aerobat,balsa,800,,M2208-class 1500KV,4,,2,2S 400-800 mAh,factory covered,90,https://rcfitguide.com/aerobatic-3d.html
+T1004,T1004 T10,Trainer,Balsa trainer,balsa,800,550,1908 1500-2000KV,4,,2,2S-3S 1500-2200 mAh,bare frame (film extra),105,https://rcfitguide.com/trainers.html
+T0504,T0504 Vogee-08,Trainer,Balsa trainer,balsa,820,450,MM1908 2050KV,4,,2,2S 800-1300 mAh,bare frame (film extra),95,https://rcfitguide.com/trainers.html
+E4004,E4004 PT-19,Trainer,Beginner trainer,foam,900,390,MM2212 1100KV,4,,3,3S 800 mAh,none (EPP/PP foam),107,https://rcfitguide.com/foam-pnp-lineup.html
+E4604,E4604 Raccoon,3D aerobat,Light 3D / park,foam,965,340,AM40 1850KV,4,,2,2S-3S 600-1000 mAh,none (EPP/PP foam),162,https://rcfitguide.com/foam-pnp-lineup.html
+E0804,E0804 Shining,Park sport,Park sport,foam,980,580,MC2216 950KV,4,,3,3S 1000-1300 mAh,none (EPP/PP foam),133,https://rcfitguide.com/foam-pnp-lineup.html
+E0604,E0604 Rainbow Z,Flying wing,Flying wing,foam,1000,320,1908 2050KV,3,elevon,2,2S 1500-2200 mAh,none (EPP/PP foam),96,https://rcfitguide.com/foam-pnp-lineup.html
+E1804,E1804 Sbach 342,3D aerobat,3D aerobat,foam,1000,460,MM2216 1270KV,4,,3,3S 1300-1800 mAh,none (EPP/PP foam),107,https://rcfitguide.com/foam-pnp-lineup.html
+E4504,E4504 P-51 Mustang,Scale warbird,Scale warbird,foam,1000,500,MC2212 1050KV,4,,3,3S 1300-1500 mAh,none (EPP/PP foam),136,https://rcfitguide.com/foam-pnp-lineup.html
+SC1704,SC1704 Extra 330,3D aerobat,1.0M 3D aerobat (balsa),balsa,1000,800,2212 930KV,4,,3,3S 1500-2200 mAh,bare frame (film extra),170,https://rcfitguide.com/aerobatic-3d.html
+SC2404B,SC2404B F4U Corsair,Scale warbird,"WWII fighter, gull wing",balsa,1000,480,2212 1250-1400KV,4,,3,3S 1300-2200 mAh,blue film included,205,https://rcfitguide.com/warbirds.html
+SCG3804,SCG3804 Savage Bobber,Vintage / scale,Vintage slow flyer,balsa,1000,600,MM2208 2600KV,6,,2,2S 1300-1500 mAh,factory covered,270,https://rcfitguide.com/balsa-pnp-guide.html
+XCG0104,XCG0104 Extra 330,3D aerobat,1.0M 3D aerobat (balsa),balsa,1000,740,MC2216 950KV,4,,3,3S 1300 mAh,factory covered,460,https://rcfitguide.com/aerobatic-3d.html
+SC3604B,SC3604B 1020,Vintage / scale,Vintage high-wing monoplane,balsa,1020,445,2212 1400KV,4,,3,3S 1500-2200 mAh,silver & yellow included,170,https://rcfitguide.com/warbirds.html
+SC3904B,SC3904B Spitfire,Scale warbird,WWII fighter,balsa,1020,390,2214 1400KV,4,,3,3S 1300-2200 mAh,olive film included,200,https://rcfitguide.com/warbirds.html
+EA0204,EA0204 KIT-FOX XL,Bush / utility,Bush / utility high-wing,balsa,1030,,MF1905 2400KV,4,,2,2S 400-800 mAh,factory covered,79,https://rcfitguide.com/warbirds.html
+E1104,E1104 Lightning,Flying wing,Flying wing,foam,1060,280,1908 2050KV,3,elevon,2,2S 600-800 mAh,none (EPP/PP foam),104,https://rcfitguide.com/foam-pnp-lineup.html
+SC1204,SC1204 BF109,Scale warbird,1930s-40s fighter,balsa,1070,550,2212 1400KV,4,,3,3S 1300-2200 mAh,bare frame (film extra),190,https://rcfitguide.com/warbirds.html
+E3704,E3704 Edge-540,3D aerobat,3D aerobat,foam,1100,620,MC2216 950KV,4,,3,3S,none (EPP/PP foam),143,https://rcfitguide.com/foam-pnp-lineup.html
+E4204,E4204 Boomerang,Flying wing,Flying wing,foam,1114,580,2212-class 1020KV,3,elevon,3,3S,none (EPP/PP foam),105,https://rcfitguide.com/foam-pnp-lineup.html
+E3404,E3404 Northern Cardinal,Glider / slow fly,Glide / slow fly,foam,1170,520,2212 1100KV,4,,2,2S 1500-1800 mAh,none (EPP/PP foam),100,https://rcfitguide.com/foam-pnp-lineup.html
+E3804,E3804 Extra-NG,3D aerobat,3D aerobat,foam,1200,700,MO2817 900KV,4,,3,3S 1300-1800 mAh,none (EPP/PP foam),229,https://rcfitguide.com/foam-pnp-lineup.html
+SC3004B,SC3004B Sopwith Camel,Scale warbird,"WWI biplane, 1:7",balsa,1200,1400,MM2815-2820 800-1000KV,4,,3,3S 2200-2800 mAh,Camel scheme included,260,https://rcfitguide.com/warbirds.html
+SCG3004,SCG3004 Sopwith Camel,Scale warbird,"WWI biplane, 1:7 scale",balsa,1200,1400,800-1000KV brushless,4,,3,3S 2200-2800 mAh,factory covered,470,https://rcfitguide.com/balsa-pnp-guide.html
+T2504,T2504 Cloud Dancer,Trainer,Balsa trainer,balsa,1300,750,2216 920KV,4,,3,3S 2200-3500 mAh,bare frame (film extra),200,https://rcfitguide.com/trainers.html
+S2604,S2604 W.29,Vintage / scale,Vintage seaplane + floats,balsa,1400,1500,2814-2820 800-1000KV,4,,4,4S 2200-2800 mAh,bare frame (film extra),250,https://rcfitguide.com/warbirds.html
+TCG1404,TCG1404 Stick-14,Trainer,High-wing trainer,balsa,1400,1600,2815-2820 800-900KV,6,,4,4S 2200-2800 mAh,factory covered,453,https://rcfitguide.com/balsa-pnp-guide.html
+XCG0304,XCG0304 Pitts S-2B,3D aerobat,1.5M 3D biplane,balsa,1520,4200,AT4125 540KV,4,,6,6S 3800-6000 mAh,factory covered,1480,https://rcfitguide.com/balsa-pnp-guide.html
+XCG0404,XCG0404 Edge-540,3D aerobat,1.5M 3D aerobat,balsa,1520,3300,AT4125 540KV,6,,6,6S 2200-3000 mAh,factory covered,1380,https://rcfitguide.com/balsa-pnp-guide.html
+XCG0204,XCG0204 Extra 260,3D aerobat,1.5M 3D aerobat,balsa,1540,2600,MC4220 410KV,4,,6,6S 2600-3700 mAh,factory covered,1300,https://rcfitguide.com/balsa-pnp-guide.html
+SCG2404,SCG2404 Fokker E.III,Scale warbird,WWI monoplane,balsa,1580,2000,900-1000KV brushless,4,,4,4S 2200-2800 mAh,factory covered,520,https://rcfitguide.com/balsa-pnp-guide.html
+T1604,T1604 Vogee-16,Trainer,Balsa trainer,balsa,1600,2700,MO2817 800-1000KV,4,,4,4S 2200-2800 mAh,bare frame (film extra),300,https://rcfitguide.com/trainers.html
+T1804,T1804 BIGBLUE,Trainer,Balsa trainer,balsa,1800,4200,M4220-class 410KV,4,+,6,6S 8000-16000 mAh,bare frame (film extra),600,https://rcfitguide.com/trainers.html
+SCG3304,SCG3304 Savage Bobber,Vintage / scale,"Vintage ultralight, 1:5, factory covered",balsa,1880,3800,MC3520 880KV,6,,4,4S 5000+ mAh,factory covered,730,https://rcfitguide.com/warbirds.html
+SA1404,SA1404 J-3 Cub,Trainer,Balsa trainer,balsa,2000,1600,MC3520 880KV,6,,3,3S-4S 1300-2200 mAh,bare frame (film extra),447,https://rcfitguide.com/trainers.html
+S1204,S1204 Shadow,Other,Giant twin-boom (bare frame),balsa,2100,4400,MC4220 410KV,6,,6,6S 8000 mAh+,bare frame (film extra),600,https://rcfitguide.com/balsa-pnp-guide.html
