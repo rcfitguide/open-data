@@ -1,5 +1,7 @@
 # Beginner RC Airplane Dataset — RC Fit Standard
 
+Human-readable dataset page: [rcfitguide.com/data](https://rcfitguide.com/data).
+
 A machine-readable dataset of **53 RC airplane models** published on [rcfitguide.com](https://rcfitguide.com/), described with the five measurable dimensions of the **RC Fit Standard** plus build, power and price fields.
 
 Canonical repository: [github.com/rcfitguide/open-data](https://github.com/rcfitguide/open-data) · CC BY 4.0.
