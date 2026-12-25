@@ -1,0 +1,47 @@
+{
+  "title": "RC Fit Guide - Static wooden display models (v1.1 addendum, December 2026)",
+  "license": "CC BY 4.0",
+  "source": "https://rcfitguide.com/data#wooden",
+  "models": [
+    {
+      "model": "VX17 KA-14",
+      "type": "Static balsa monoplane kit",
+      "wingspan": 460,
+      "length": 300,
+      "height": 120,
+      "scale": "1:24",
+      "price": 55.99,
+      "notes": "Laser-cut balsa skeleton frame; no electronics, no motor, no battery"
+    },
+    {
+      "model": "VC05 Fokker Dr.I",
+      "type": "Static wooden triplane kit",
+      "wingspan": 190,
+      "length": 160,
+      "height": 100,
+      "scale": "1:38",
+      "price": 48.99,
+      "notes": "Laser-cut wooden model in a wooden box; no electronics, no motor, no battery"
+    },
+    {
+      "model": "VC03 Albatros D.III",
+      "type": "Static wooden biplane kit",
+      "wingspan": 190,
+      "length": 155,
+      "height": 90,
+      "scale": "1:48",
+      "price": 48.99,
+      "notes": "Laser-cut wooden model with engraved wooden display box; no electronics, no motor, no battery"
+    },
+    {
+      "model": "VM02 Vintage Car-II",
+      "type": "Mechanical wooden 3D puzzle",
+      "wingspan": null,
+      "length": 153,
+      "height": 96,
+      "scale": "n/a (static)",
+      "price": 55.99,
+      "notes": "Static wooden model of an early horseless carriage; moving wheels and mechanical parts; no electronics"
+    }
+  ]
+}

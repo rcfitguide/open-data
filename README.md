@@ -63,9 +63,22 @@ The purpose is neutral, structured reference data for hobbyists, teachers, clubs
 - Prices are **USD street prices for the PNP configuration** at compile time; they are indicative, not live retail quotes, and vary by retailer and date.
 - Data was transcribed from the published pages on rcfitguide.com — values were not independently bench-tested for this release.
 
+## Static wooden display models addendum (v1.1, December 2026)
+
+Four static wooden display kits added in December 2026 are published as a separate addendum. They have no motor, radio or battery and are **not** part of the five-dimension 53-row RC airplane dataset; they are listed separately so the five-dimension schema stays clean.
+
+| Model | Type | Wingspan (mm) | Length (mm) | Height (mm) | Scale | Price (USD) |
+|---|---|---|---|---|---|---|
+| VX17 KA-14 | Static balsa monoplane kit | 460 | 300 | 120 | 1:24 | 55.99 |
+| VC05 Fokker Dr.I | Static wooden triplane kit | 190 | 160 | 100 | 1:38 | 48.99 |
+| VC03 Albatros D.III | Static wooden biplane kit | 190 | 155 | 90 | 1:48 | 48.99 |
+| VM02 Vintage Car-II | Mechanical wooden 3D puzzle | — | 153 | 96 | n/a | 55.99 |
+
+Files: wooden-static-models.csv and wooden-static-models.json; machine-readable landing page: https://rcfitguide.com/data#wooden.
+
 ## Suggested citation
 
-> RC Fit Guide. *Beginner RC Airplane Dataset — RC Fit Standard* (v1.0, December 2026). https://rcfitguide.com/ · CC BY 4.0
+> RC Fit Guide. *Beginner RC Airplane Dataset — RC Fit Standard* (v1.0, December 2026; static wooden display models addendum v1.1, December 2026). https://rcfitguide.com/ · CC BY 4.0
 
 ## Machine access
 
@@ -75,4 +88,6 @@ Repository: https://github.com/rcfitguide/open-data
 https://raw.githubusercontent.com/rcfitguide/open-data/main/beginner-plane-data.json
 https://raw.githubusercontent.com/rcfitguide/open-data/main/beginner-plane-data.csv
 https://raw.githubusercontent.com/rcfitguide/open-data/main/rc-fit-standard.json
+https://raw.githubusercontent.com/rcfitguide/open-data/main/wooden-static-models.csv
+https://raw.githubusercontent.com/rcfitguide/open-data/main/wooden-static-models.json
 ```

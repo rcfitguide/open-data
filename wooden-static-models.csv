@@ -1,0 +1,5 @@
+model,type,wingspan_mm,length_mm,height_mm,scale,price_usd,notes
+VX17 KA-14,Static balsa monoplane kit,460,300,120,1:24,55.99,"Laser-cut balsa skeleton frame; no electronics, no motor, no battery"
+VC05 Fokker Dr.I,Static wooden triplane kit,190,160,100,1:38,48.99,"Laser-cut wooden model in a wooden box; no electronics, no motor, no battery"
+VC03 Albatros D.III,Static wooden biplane kit,190,155,90,1:48,48.99,"Laser-cut wooden model with engraved wooden display box; no electronics, no motor, no battery"
+VM02 Vintage Car-II,Mechanical wooden 3D puzzle,,153,96,n/a (static),55.99,Static wooden model of an early horseless carriage; moving wheels and mechanical parts; no electronics

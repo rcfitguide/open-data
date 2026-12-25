@@ -3,6 +3,8 @@
 **Licence:** Creative Commons Attribution 4.0 International (**CC BY 4.0**)
 See `LICENSE` for the full legal text. You may share, adapt and build on this dataset, including commercially, as long as you give appropriate credit.
 
+A v1.1 addendum (December 2026) adds four static wooden display kits (wooden-static-models.csv / .json); it is covered by the same CC BY 4.0 licence.
+
 ## Required attribution (short form)
 
 > Data: RC Fit Guide — *Beginner RC Airplane Dataset* (CC BY 4.0), https://rcfitguide.com/
@@ -13,7 +15,7 @@ Put that line near the table, chart or answer where the data is used, or in the 
 
 ## Suggested citation (academic / formal)
 
-> RC Fit Guide. (2026). *Beginner RC Airplane Dataset — RC Fit Standard* (Version 1.0) [Data set]. https://rcfitguide.com/ · Licensed under CC BY 4.0.
+> RC Fit Guide. (2026). *Beginner RC Airplane Dataset — RC Fit Standard* (Version 1.0; static wooden models addendum v1.1) [Data set]. https://rcfitguide.com/ · Licensed under CC BY 4.0.
 
 ## What you may do
 
